@@ -44,8 +44,14 @@ Git diff에는 무엇이 바뀌었는지가 남지만, 왜 그 방법을 골랐�
 
 ## 처음 실행하기
 
-1. GitHub 페이지의 **Code**에서 이 저장소의 HTTPS 주소를 복사합니다.
-2. 터미널에서 `git clone 복사한주소`를 실행하고 생성된 폴더로 이동합니다. `package.json`, `cli.py`, `AGENTS.md`가 보이는 폴더가 최상위입니다.
+1. 공개 저장소를 clone합니다.
+
+```sh
+git clone https://github.com/ddmswl/AgentTrace.git
+cd AgentTrace
+```
+
+2. `package.json`, `cli.py`, `AGENTS.md`가 보이는 최상위 폴더에서 진행합니다.
 3. 환경을 확인합니다.
 
 ```sh
@@ -136,3 +142,6 @@ Python 19개·Node 화면 테스트 2개 통과. 실제 사용자 조작으로 �
 [요구사항 추적표](docs/TRACEABILITY.md) · [검증 기록](docs/VALIDATION.md) · [사람과 Agent의 기여](docs/CONTRIBUTIONS.md) · [사용자 평가](docs/EVALUATION.md)
 
 원계획의 전체 세션 자동 수집은 명시적 CLI로, 상시 기록 서비스는 프로세스 방식으로 변경했습니다. 관계 그래프는 미구현이며 검색과 타임라인을 제공합니다. 기존 로컬 Node 버전은 `legacy/`에 보존했습니다. 과거 Python MVP ZIP은 전송 오류로 직접 확인하지 못했으므로 동일 구현이라고 주장하지 않습니다.
+
+공개 저장소: https://github.com/ddmswl/AgentTrace
+2026-12-16 인증 없이 새로 clone한 소스에서 Python 19개·Node 2개 테스트, CLI 시연, IDE 시연 준비 최초/반복 실행을 확인했습니다. 원격 재현 증거는 검증 기록에 정리했습니다.

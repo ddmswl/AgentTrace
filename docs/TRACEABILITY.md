@@ -19,7 +19,7 @@
 | R13 | 사용자 2~3명 시연·피드백 | docs/EVALUATION.md | 실제 응답 없음 | 미수행. 시연 스크립트를 사람 피드백으로 계산하지 않음 |
 | R14 | 이미지 포함 README, 설치·실행 | README.md, docs/images/demo-result.svg | 실제 출력에서 이미지 생성, 별도 복사본에서 테스트·시연 재현 완료 | CLI 절차 재현 완료, IDE 단계는 대기 |
 | R15 | 실제 사용하는 Agent/Harness 설정 | AGENTS.md, .vscode/launch.json, tasks.json | 기록·검증 명령, 시연 준비 반복 실행 | 운영지침 사용. 별도 Hook/MCP/Skill 미사용 |
-| R16 | 3쪽 이내 제출 PDF | 추적 표·기여·검증 문서가 입력 자료 | 3쪽 PDF 생성·렌더 확인, GitHub URL 미정 | PDF 완료. 공개·게시 및 URL 반영은 외부 연결 확인 필요 |
+| R16 | 3쪽 이내 제출 PDF | 추적 표·기여·검증 문서가 입력 자료 | 3쪽 PDF 생성·렌더 확인, 공개 레포 주소 반영 | PDF·공개 게시 완료. 인증 없는 clone 재현 통과 |
 
 ## 원계획의 변경·미구현 요구
 
@@ -37,4 +37,4 @@
 
 ## 게시 준비 갱신
 
-개인 임시 경로를 제거하고 preLaunchTask로 tools/prepare_demo.py를 실행한다. 최초 실행에서 현재 clone 경로에 시연을 만들고 이후 실행은 기존 작업을 보존한다. GitHub 게시 여부는 원격에서 확인하기 전까지 완료로 기록하지 않는다.
+개인 임시 경로를 제거하고 preLaunchTask로 tools/prepare_demo.py를 실행한다. 최초 실행에서 현재 clone 경로에 시연을 만들고 이후 실행은 기존 작업을 보존한다. https://github.com/ddmswl/AgentTrace 를 Public으로 게시하고 인증 없는 clone·테스트·시연 준비 재현을 확인했다.

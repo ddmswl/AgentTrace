@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AgentTrace: 시연 준비",
+      "type": "process",
+      "command": "python3",
+      "args": ["${workspaceFolder}/tools/prepare_demo.py"],
+      "options": {"cwd": "${workspaceFolder}"},
+      "problemMatcher": [],
+      "presentation": {"reveal": "silent", "panel": "dedicated"}
+    }
+  ]
+}

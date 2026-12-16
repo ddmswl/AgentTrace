@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "AgentTrace 시연",
+      "type": "extensionHost",
+      "request": "launch",
+      "preLaunchTask": "AgentTrace: 시연 준비",
+      "args": [
+        "--extensionDevelopmentPath=${workspaceFolder}",
+        "${workspaceFolder}/demo-output/title-project"
+      ]
+    }
+  ]
+}

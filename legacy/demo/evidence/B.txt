@@ -1,0 +1,29 @@
+목표  설명 문구 변경의 검증 여부를 표시한다
+
+Why  미확인
+
+검증  미확인
+
+커밋  연결됨
+
+
+
+2026-12-05T10:33:33.023Z  사용자  |  요청
+goal  설명 문구 변경의 검증 여부를 표시한다
+base  379f4cd01a5a343513a1bd654314e7cbd992c783
+
+2026-12-05T10:33:33.074Z  에이전트 CLI  |  변경 초안
+reason  사용 방법을 문서화
+files  ?? README.md
+diff  
+
+2026-12-05T10:33:33.145Z  Git  |  커밋
+hash  742cecef843661bdaeb7eeeec3e8e54bfd3f84d7
+files  A	README.md
+diff  diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..33bd126
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1 @@
++공백만 포함한 제목은 등록할 수 없습니다.

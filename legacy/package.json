@@ -1,0 +1,18 @@
+{
+  "name": "agenttrace-local", "displayName": "AgentTrace", "description": "작업 요청·변경·검증·커밋을 연결하는 로컬 기록 도구", "publisher": "agenttrace-local", "version": "0.1.0",
+  "engines": {"vscode": "^1.85.0"}, "main": "./extension.js",
+  "activationEvents": ["onView:agenttrace.cards"],
+  "capabilities": {"untrustedWorkspaces": {"supported": false}},
+  "contributes": {
+    "views": {"explorer": [{"id":"agenttrace.cards","name":"AgentTrace 작업 카드"}]},
+    "commands": [
+      {"command":"agenttrace.new","title":"AgentTrace: 작업 카드 만들기"},
+      {"command":"agenttrace.confirm","title":"AgentTrace: Why 확인"},
+      {"command":"agenttrace.open","title":"AgentTrace: 기록 열기"},
+      {"command":"agenttrace.link","title":"AgentTrace: 현재 커밋 연결"},
+      {"command":"agenttrace.delete","title":"AgentTrace: 기록 삭제"}
+    ],
+    "menus": {"view/title":[{"command":"agenttrace.new","when":"view == agenttrace.cards","group":"navigation"}],
+      "view/item/context":[{"command":"agenttrace.confirm","when":"viewItem == traceCard"},{"command":"agenttrace.link","when":"viewItem == traceCard"},{"command":"agenttrace.delete","when":"viewItem == traceCard"}]}
+  }
+}

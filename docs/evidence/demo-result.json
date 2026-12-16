@@ -1,0 +1,70 @@
+{
+  "repo": "임시 Git 저장소 (실제 경로는 재실행 출력 참조)",
+  "complete_card": "dba3c5df-a6f2-4ce5-8838-dd7aaa3e1684",
+  "incomplete_card": "519d3bc7-54d7-4068-bb62-2a811ed2a435",
+  "commit": "1822881744d116ea22cb9ec50b1f6623fb9f5d7a",
+  "failed_test": {
+    "result": "failed",
+    "exit_code": 1,
+    "stable": true,
+    "card_id": "dba3c5df-a6f2-4ce5-8838-dd7aaa3e1684"
+  },
+  "passed_test": {
+    "result": "passed",
+    "exit_code": 0,
+    "stable": true,
+    "card_id": "dba3c5df-a6f2-4ce5-8838-dd7aaa3e1684"
+  },
+  "complete_status": {
+    "flags": {
+      "why": true,
+      "decision": true,
+      "capture": true,
+      "verification": true,
+      "review": true,
+      "commit": true
+    },
+    "missing": [],
+    "complete": true,
+    "label": "완료"
+  },
+  "incomplete_status": {
+    "flags": {
+      "why": false,
+      "decision": false,
+      "capture": false,
+      "verification": false,
+      "review": false,
+      "commit": false
+    },
+    "missing": [
+      "목표 미확인",
+      "결정 이유 미확인",
+      "변경 수집 필요",
+      "검증 없음·실패·오래됨",
+      "사람 검토 필요",
+      "일치하는 커밋 미연결"
+    ],
+    "complete": false,
+    "label": "진행 중"
+  },
+  "after_code_change": {
+    "flags": {
+      "why": true,
+      "decision": true,
+      "capture": false,
+      "verification": false,
+      "review": false,
+      "commit": false
+    },
+    "missing": [
+      "변경 수집 필요",
+      "검증 없음·실패·오래됨",
+      "사람 검토 필요",
+      "일치하는 커밋 미연결"
+    ],
+    "complete": false,
+    "label": "재검토"
+  },
+  "human_review": "simulated by demo script, not a real user evaluation"
+}

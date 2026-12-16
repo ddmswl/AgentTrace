@@ -1,0 +1,104 @@
+{
+  "name": "agenttrace-local",
+  "displayName": "AgentTrace",
+  "description": "목표·결정 이유·변경·검증·사람 확인·커밋을 연결하는 로컬 도구",
+  "publisher": "agenttrace-local",
+  "version": "0.2.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onView:agenttrace.cards"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false,
+      "description": "Git 조회와 선택한 테스트 명령을 실행하므로 신뢰한 작업 공간이 필요합니다."
+    },
+    "virtualWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "views": {
+      "explorer": [
+        {
+          "id": "agenttrace.cards",
+          "name": "AgentTrace 작업 카드"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "agenttrace.new",
+        "title": "AgentTrace: 작업 만들기",
+        "icon": "$(add)"
+      },
+      {
+        "command": "agenttrace.open",
+        "title": "AgentTrace: 작업 열기"
+      },
+      {
+        "command": "agenttrace.refresh",
+        "title": "AgentTrace: 새로고침",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "agenttrace.search",
+        "title": "AgentTrace: 검색",
+        "icon": "$(search)"
+      },
+      {
+        "command": "agenttrace.filter",
+        "title": "AgentTrace: 누락 필터",
+        "icon": "$(filter)"
+      },
+      {
+        "command": "agenttrace.diagnose",
+        "title": "AgentTrace: 연결 확인"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "agenttrace.new",
+          "when": "view == agenttrace.cards",
+          "group": "navigation@0"
+        },
+        {
+          "command": "agenttrace.refresh",
+          "when": "view == agenttrace.cards",
+          "group": "navigation@1"
+        },
+        {
+          "command": "agenttrace.search",
+          "when": "view == agenttrace.cards",
+          "group": "navigation@2"
+        },
+        {
+          "command": "agenttrace.filter",
+          "when": "view == agenttrace.cards",
+          "group": "navigation@3"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "AgentTrace",
+      "properties": {
+        "agenttrace.pythonPath": {
+          "type": "string",
+          "default": "python3",
+          "description": "Python 3.11+ 실행 파일 경로. Windows에서는 python 또는 전체 경로를 사용하세요."
+        }
+      }
+    }
+  },
+  "extensionKind": [
+    "workspace"
+  ],
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -v && node --test tests/ui.test.js",
+    "demo": "python3 demo.py"
+  }
+}
